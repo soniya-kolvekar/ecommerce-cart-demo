@@ -1,0 +1,24 @@
+const products = [
+  { id: 1, name: "Wireless Earbuds", price: 1999, image: "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2lyZWxlc3MlMjBlYXJidWRzfGVufDB8fDB8fHww" },
+  { id: 2, name: "Smart Watch", price: 3499, image: "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c21hcnQlMjB3YXRjaHxlbnwwfHwwfHx8MA%3D%3D" },
+  { id: 3, name: "Bluetooth Speaker", price: 2999, image: "https://images.unsplash.com/photo-1589256469067-ea99122bbdc4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Ymx1ZXRvb3RoJTIwc3BlYWtlcnxlbnwwfHwwfHx8MA%3D%3D" },
+  { id: 4, name: "Gaming Mouse", price: 1599, image: "https://images.unsplash.com/photo-1628832307345-7404b47f1751?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Z2FtaW5nJTIwbW91c2V8ZW58MHx8MHx8fDA%3D" },
+  { id: 5, name: "Mechanical Keyboard", price: 4499, image: "https://images.unsplash.com/photo-1593642532400-2682810df593" },
+  { id: 6, name: "Laptop Stand", price: 1299, image: "https://images.unsplash.com/photo-1623251606108-512c7c4a3507?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bGFwdG9wJTIwc3RhbmR8ZW58MHx8MHx8fDA%3D" },
+  { id: 7, name: "Portable SSD 1TB", price: 6499, image: "https://images.unsplash.com/photo-1657731739866-d3971e421622?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cG9ydGFibGUlMjBzc2QlMjAxdGJ8ZW58MHx8MHx8fDA%3D" },
+  { id: 8, name: "Noise Cancelling Headphones", price: 7999, image: "https://images.unsplash.com/photo-1612478120679-5b7412e15f84?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bm9pc2UlMjBjYW5jZWxsaW5nJTIwaGVhZHBob25lc3xlbnwwfHwwfHx8MA%3D%3D" },
+  { id: 9, name: "4K Monitor", price: 14999, image: "https://plus.unsplash.com/premium_photo-1669380425564-6e1a281a4d30?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8NGslMjBtb25pdG9yfGVufDB8fDB8fHww" },
+  { id: 10, name: "Webcam HD", price: 2299, image: "https://images.unsplash.com/photo-1626581795188-8efb9a00eeec?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8d2ViY2FtJTIwaGR8ZW58MHx8MHx8fDA%3D" },
+  { id: 11, name: "Ring Light", price: 1899, image: "https://plus.unsplash.com/premium_photo-1684611913202-479ff05703da?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cmluZyUyMGxpZ2h0fGVufDB8fDB8fHww" },
+  { id: 12, name: "Fitness Tracker", price: 2499, image: "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Zml0bmVzcyUyMHRyYWNrZXJ8ZW58MHx8MHx8fDA%3D" },
+  { id: 13, name: "Smartphone Tripod", price: 899, image: "https://images.unsplash.com/photo-1599482883682-16b1acef228d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c21hcnRwaG9uZSUyMHRyaXBvZHxlbnwwfHwwfHx8MA%3D%3D" },
+  { id: 14, name: "Power Bank 20000mAh", price: 1599, image: "https://images.unsplash.com/photo-1644571669401-9ab344866592?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cG93ZXIlMjBiYW5rfGVufDB8fDB8fHww" },
+  { id: 15, name: "USB-C Hub", price: 1299, image: "https://images.unsplash.com/photo-1616578781650-cd818fa41e57?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8dXNiJTIwYyUyMGh1YnxlbnwwfHwwfHx8MA%3D%3D" },
+  { id: 16, name: "Gaming Chair", price: 11999, image: "https://images.unsplash.com/photo-1670946839270-cc4febd43b09?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Z2FtaW5nJTIwY2hhaXJ8ZW58MHx8MHx8fDA%3D" },
+  { id: 17, name: "Wireless Charger", price: 999, image: "https://images.unsplash.com/photo-1591290619618-904f6dd935e3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8d2lyZWxlc3MlMjAlMjBjaGFyZ2VyfGVufDB8fDB8fHww" },
+  { id: 18, name: "Drone Camera", price: 29999, image: "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZHJvbmUlMjBjYW1lcmF8ZW58MHx8MHx8fDA%3D" },
+  { id: 19, name: "DSLR Camera", price: 39999, image: "https://images.unsplash.com/photo-1616423640778-28d1b53229bd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZHNsciUyMGNhbWVyYXxlbnwwfHwwfHx8MA%3D%3D" },
+  { id: 20, name: "Smart Glasses", price: 15999, image: "https://plus.unsplash.com/premium_photo-1733892954342-8c7944436b89?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c21hcnQlMjBnbGFzc2VzfGVufDB8fDB8fHww" },
+];
+
+export default products;
